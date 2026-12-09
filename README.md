@@ -9,13 +9,11 @@ Nextflow DSL2 · Automated Sequence Retrieval (NCBI Entrez) · Multiple Sequence
 
 #### 1.1 Purpose of this Work:
 
-At the core of this repository is the **comparative nucleotide sequence analysis of Hepatitis D Virus (HDV)** to investigate its genetic diversity and prepare sequence alignments for downstream evolutionary and phylogenetic analyses.
+At the core of this repository is the **comparative nucleotide sequence analysis of Hepatitis D Virus (HDV)** to investigate its genetic diversity and prepare the resulting sequence alignments for downstream evolutionary and phylogenetic analyses. 
 
-The objective was to **automate previously manual sequence analysis** steps and prepare the resulting alignment for downstream evolutionary and phylogenetic analyses.
+The objective was to **automate previously manual sequence analysis** steps using **Nextflow DSL2 and Apptainer.**
 
 The project is based on a bioinformatics task proposed by **Prof. Dr.-Ing. Piotr Wojciech Dabrowski (HTW Berlin)**.
-
-https://www.ncbi.nlm.nih.gov/search/all/?term=M21012
 <br>
 <br>
 
@@ -27,6 +25,7 @@ HDV exhibits substantial **genetic diversity**, with eight distinct genotypes (H
 
 **Comparative nucleotide sequence analysis** provides the basis for identifying conserved and variable genomic regions and investigating evolutionary relationships between viral isolates.
 
+https://www.ncbi.nlm.nih.gov/search/all/?term=M21012
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11124437/
 <br>
 <br>
