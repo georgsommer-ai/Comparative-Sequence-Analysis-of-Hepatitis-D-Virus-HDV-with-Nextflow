@@ -26,6 +26,7 @@ HDV exhibits substantial **genetic diversity**, with eight distinct genotypes (H
 **Comparative nucleotide sequence analysis** provides the basis for identifying conserved and variable genomic regions and investigating evolutionary relationships between viral isolates.
 
 https://www.ncbi.nlm.nih.gov/search/all/?term=M21012
+
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11124437/
 <br>
 <br>
