@@ -13,8 +13,6 @@ At the core of this repository is the **comparative nucleotide sequence analysis
 
 The project is based on a bioinformatics task proposed by **Prof. Dr.-Ing. Piotr Wojciech Dabrowski (HTW Berlin)**.
 
-The **goal was to demonstrate my skills** in workflow development, computational sequence analysis, containerization, and reproducible research using **Nextflow** and **Apptainer**.
-
 The objective was to automate previously manual sequence analysis steps and prepare the resulting alignment for downstream evolutionary and phylogenetic analyses.
 
 https://www.ncbi.nlm.nih.gov/search/all/?term=M21012
@@ -44,7 +42,8 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC11124437/
 
 **c.** How does automated alignment trimming affect alignment length, gap content, and sequence retention?
 
-
+<br>
+<br>
 
 #### 1.4 Bioinformatics Tasks
 
@@ -58,7 +57,8 @@ To address these research questions, a **reproducible, containerized workflow us
 
 The resulting trimmed alignment serves as the basis for downstream evolutionary and phylogenetic analyses.
 
-
+<br>
+<br>
 
 
 #### 1.5 Dataset
@@ -99,6 +99,8 @@ Pairwise nucleotide sequence identity ranges from **83.8% to 96.3%**.
 - Sequences seq2, seq3, seq4, and seq5 exhibit particularly high pairwise sequence identity (94.8-96.3%).
 
 **Conclusion a:** The sequences exhibit considerable genetic variability, with a subset of highly similar sequences.
+<br>
+<br>
 
 **b.** Which genomic regions are **evolutionarily conserved**, and which exhibit a high degree of **sequence variability**?
 
@@ -118,7 +120,8 @@ Analysis of 100-nucleotide windows relative to the reference genome (M21012.1) i
 | 1101-1200 | 94.9% |
 
 **Conclusion b:** Sequence conservation is unevenly distributed across the genome. Positions 1101-1200 exhibit the highest conservation, whereas positions 101-200 exhibit the highest variability among the evaluated windows. These findings indicate conservation within the analyzed dataset but do not establish evolutionary constraints.
-
+<br>
+<br>
 **c.** How does automated alignment trimming affect alignment length, gap content, and sequence retention?
 
 | Metric | Before trimming | After trimming |
@@ -130,31 +133,8 @@ Analysis of 100-nucleotide windows relative to the reference genome (M21012.1) i
 | Gap content | 1.09% | 0.07% |
 
 **Conclusion c:** Automated alignment trimming using trimAl removed **93.7% of all alignment gaps** while retaining **98.53% of the original alignment** and all six sequences.
-
-
-
-### 2. Alte Version: Main Findings / Answers to the Research Questions
-
-The Nextflow workflow successfully generated a multiple sequence alignment of **six nucleotide sequences**.
-
-Alignment trimming reduced the alignment length from **1,697 to 1,672 positions**, retaining **98.53% of the original alignment** and all six sequences.
-
-**a.** To what extent do the nucleotide sequences differ?
-
-Pairwise nucleotide sequence identity ranges from **83.9% to 96.2%**, indicating substantial differences between some sequences and high similarity between others.
-
-**b.** Which regions are conserved, and which exhibit high sequence variability?
-
-Of the 1,611 alignment positions containing unambiguous nucleotides in all six sequences:
-
-- **1,254 positions (77.8%)** are identical.
-- **357 positions (22.2%)** are variable.
-
-The distribution of conserved positions varies considerably across the alignment.
-
-**c.** What are the phylogenetic relationships between the sequences?
-
-Phylogenetic tree reconstruction is beyond the scope of the current workflow and represents a potential future extension.
+<br>
+<br>
 
 
 
@@ -205,7 +185,7 @@ flowchart TD
     class O future
 ```
 
-
+<br>
 <br>
 
 ### 4. Workflow Execution and Reproducibility
@@ -226,6 +206,8 @@ The workflow was successfully executed in the following environment:
 MAFFT and trimAl are executed in **version-pinned containers provided by the Galaxy Project** and do not require local installation.
 
 GNU wget and internet access are required for sequence retrieval.
+<br>
+<br>
 
 #### 4.2 Workflow Configuration
 
@@ -235,6 +217,8 @@ Execution settings are defined in `nextflow.config`, separating workflow logic f
 - **Parameterization:** Configurable reference accession and output directories.
 - **Data caching:** Persistent storage of downloaded sequences.
 - **Automated reporting:** Execution report, timeline, trace, and workflow DAG.
+<br>
+<br>
 
 #### 4.3 Workflow Execution
 
@@ -249,7 +233,8 @@ To specify an alternative reference accession:
 ```bash
 nextflow run hepatitis.nf --accession ACCESSION_ID
 ```
-
+<br>
+<br>
 #### 4.4 Execution Reports
 
 Nextflow automatically generates the following reports to document workflow execution and resource utilization:
@@ -262,6 +247,8 @@ Nextflow automatically generates the following reports to document workflow exec
 | `workflow_dag.html` | Directed acyclic graph of the workflow |
 
 All execution reports are stored in the `reports/` directory.
+<br>
+<br>
 
 #### 4.5 Output Files
 
@@ -273,6 +260,8 @@ All execution reports are stored in the `reports/` directory.
 | `M21012_mafft.fasta_report.html` | Alignment trimming report |
 
 All analysis results are stored in the `output/` directory.
+<br>
+<br>
 
 ### 5. References and Acknowledgements
 
@@ -287,6 +276,8 @@ https://gitlab.com/dabrowskiw/cq-examples/-/blob/master/data/hepatitis_combined.
 **NCBI GenBank.** Hepatitis D Virus reference sequence, accession M21012.1.
 
 https://www.ncbi.nlm.nih.gov/nuccore/M21012.1
+<br>
+<br>
 
 #### 5.2 Software References
 
@@ -313,6 +304,8 @@ https://doi.org/10.1093/bioinformatics/btp348
 Kurtzer, G. M., Sochat, V. & Bauer, M. W. (2017). Singularity: Scientific containers for mobility of compute. *PLOS ONE*, 12(5), e0177459.
 
 https://doi.org/10.1371/journal.pone.0177459
+<br>
+<br>
 
 © 2026 Georg Sommer. All rights reserved.
 
