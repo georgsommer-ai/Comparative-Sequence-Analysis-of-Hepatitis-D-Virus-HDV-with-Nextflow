@@ -2,7 +2,7 @@
 <br>
 Nextflow DSL2 · Automated Sequence Retrieval (NCBI Entrez) · Multiple Sequence Alignment (MAFFT) · Alignment Trimming (trimAl) · Apptainer · Reproducible Workflows
 <br>
-
+<br>
 
 
 ### 1. Project Overview
