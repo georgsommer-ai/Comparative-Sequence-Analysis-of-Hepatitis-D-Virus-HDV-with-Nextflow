@@ -95,6 +95,7 @@ Pairwise nucleotide sequence identity ranges from **83.8% to 96.3%**.
 **Conclusion a:** The sequences exhibit considerable genetic variability, with a subset of highly similar sequences.
 <br>
 <br>
+<br>
 
 **b.** Which genomic regions are **evolutionarily conserved**, and which exhibit a high degree of **sequence variability**?
 
@@ -118,6 +119,7 @@ Analysis of 100-nucleotide windows relative to the reference genome (M21012.1) i
 *Fig. 2: Sequence conservation across the HDV reference genome (M21012.1), calculated in non-overlapping 100-nucleotide windows, excluding gaps and ambiguous nucleotides.*
 
 **Conclusion b:** Sequence conservation is unevenly distributed across the genome. Positions 1101-1200 exhibit the highest conservation, whereas positions 101-200 exhibit the highest variability among the evaluated windows. These findings indicate conservation within the analyzed dataset but do not establish evolutionary constraints.
+<br>
 <br>
 <br>
 
