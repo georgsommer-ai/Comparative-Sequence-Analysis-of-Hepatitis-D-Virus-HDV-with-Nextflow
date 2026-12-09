@@ -19,7 +19,6 @@ https://www.ncbi.nlm.nih.gov/search/all/?term=M21012
 <br>
 <br>
 
-
 #### 1.2 Biological Context:
 
 **Hepatitis D Virus (HDV)** is a small, single-stranded, circular RNA virus with a genome of approximately 1,700 nucleotides. It depends on Hepatitis B Virus (HBV) for the production of infectious viral particles.
@@ -32,8 +31,6 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC11124437/
 <br>
 <br>
 
-
-
 #### 1.3 Research Questions
 
 **a.** To what extent do the nucleotide sequences of different HDV isolates differ?
@@ -41,7 +38,6 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC11124437/
 **b.** Which genomic regions are **evolutionarily conserved**, and which exhibit a high degree of **sequence variability**?
 
 **c.** How does automated alignment trimming affect alignment length, gap content, and sequence retention?
-
 <br>
 <br>
 
@@ -56,10 +52,8 @@ To address these research questions, a **reproducible, containerized workflow us
 5. Perform **alignment trimming** using trimAl.
 
 The resulting trimmed alignment serves as the basis for downstream evolutionary and phylogenetic analyses.
-
 <br>
 <br>
-
 
 #### 1.5 Dataset
 
@@ -75,8 +69,6 @@ https://gitlab.com/dabrowskiw/cq-examples/-/blob/master/data/hepatitis_combined.
 <br>
 <br>
 
-
-
 #### 1.6 Workflow Design Requirements
 
 - **Software portability:** Execution of MAFFT and trimAl in version-pinned Apptainer containers without local installations of either tool.
@@ -85,8 +77,6 @@ https://gitlab.com/dabrowskiw/cq-examples/-/blob/master/data/hepatitis_combined.
 - **Modularity:** Independent, reusable Nextflow DSL2 processes.
 <br>
 <br>
-
-
 
 ### 2. Main Findings / Answers to the Research Questions
 
@@ -122,6 +112,7 @@ Analysis of 100-nucleotide windows relative to the reference genome (M21012.1) i
 **Conclusion b:** Sequence conservation is unevenly distributed across the genome. Positions 1101-1200 exhibit the highest conservation, whereas positions 101-200 exhibit the highest variability among the evaluated windows. These findings indicate conservation within the analyzed dataset but do not establish evolutionary constraints.
 <br>
 <br>
+
 **c.** How does automated alignment trimming affect alignment length, gap content, and sequence retention?
 
 | Metric | Before trimming | After trimming |
@@ -136,11 +127,7 @@ Analysis of 100-nucleotide windows relative to the reference genome (M21012.1) i
 <br>
 <br>
 
-
-
 ### 3. Workflow overview
-
- 
 
 
 ```mermaid
@@ -235,6 +222,7 @@ nextflow run hepatitis.nf --accession ACCESSION_ID
 ```
 <br>
 <br>
+
 #### 4.4 Execution Reports
 
 Nextflow automatically generates the following reports to document workflow execution and resource utilization:
@@ -308,6 +296,8 @@ https://doi.org/10.1371/journal.pone.0177459
 <br>
 
 © 2026 Georg Sommer. All rights reserved.
+<br>
+<br>
 
 
 
