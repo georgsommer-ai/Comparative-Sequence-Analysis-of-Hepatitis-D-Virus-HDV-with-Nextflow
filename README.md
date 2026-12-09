@@ -112,6 +112,7 @@ Analysis of 100-nucleotide windows relative to the reference genome (M21012.1) i
 | 401-500 | 90.0% |
 | 701-800 | 92.4% |
 | 1101-1200 | 94.9% |
+<br>
 
 ![Sequence Conservation Plot](plots/sequence_conservation.png)
 
