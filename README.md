@@ -88,6 +88,10 @@ Pairwise nucleotide sequence identity ranges from **83.8% to 96.3%**.
 - Sequence identity between the HDV reference (M21012.1) and the five comparative sequences ranges from **85.4% to 89.2%**.
 - Sequences seq2, seq3, seq4, and seq5 exhibit particularly high pairwise sequence identity (94.8-96.3%).
 
+![Pairwise Sequence Identity Heatmap](plots/pairwise_sequence_identity.png)
+
+*Fig. 1: Pairwise nucleotide sequence identity calculated from the untrimmed MAFFT alignment, excluding gaps and ambiguous nucleotides.*
+
 **Conclusion a:** The sequences exhibit considerable genetic variability, with a subset of highly similar sequences.
 <br>
 <br>
@@ -108,6 +112,10 @@ Analysis of 100-nucleotide windows relative to the reference genome (M21012.1) i
 | 401-500 | 90.0% |
 | 701-800 | 92.4% |
 | 1101-1200 | 94.9% |
+
+![Sequence Conservation Plot](plots/sequence_conservation.png)
+
+*Fig. 2: Sequence conservation across the HDV reference genome (M21012.1), calculated in non-overlapping 100-nucleotide windows, excluding gaps and ambiguous nucleotides.*
 
 **Conclusion b:** Sequence conservation is unevenly distributed across the genome. Positions 1101-1200 exhibit the highest conservation, whereas positions 101-200 exhibit the highest variability among the evaluated windows. These findings indicate conservation within the analyzed dataset but do not establish evolutionary constraints.
 <br>
